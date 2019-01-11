@@ -4,3 +4,11 @@
 
 - [EC2インスタンスにインプレースデプロイ](https://github.com/ot-nemoto/CodeDeployDemo/wiki/InPlace-EC2Instances)
 - [AutoScalingGroupにインプレースデプロイ](https://github.com/ot-nemoto/CodeDeployDemo/wiki/InPlace-AutoScalingGroup)
+
+### References
+
+- [AWS CodeDeploy のサービスロールを作成する](https://docs.aws.amazon.com/ja_jp/codedeploy/latest/userguide/getting-started-create-service-role.html)
+- [Amazon EC2 インスタンス用の IAM インスタンスプロファイルを作成する](https://docs.aws.amazon.com/ja_jp/codedeploy/latest/userguide/getting-started-create-iam-instance-profile.html)
+- [AWS CodeDeploy 用の Amazon EC2 インスタンスの作成](https://docs.aws.amazon.com/ja_jp/codedeploy/latest/userguide/instances-ec2-create.html)
+- [アプリケーションおよびデプロイグループの作成](https://docs.aws.amazon.com/ja_jp/codedeploy/latest/userguide/tutorials-github-create-application.html)
+- [アプリケーションをインスタンスにデプロイする](https://docs.aws.amazon.com/ja_jp/codedeploy/latest/userguide/tutorials-github-deploy-application.html)
