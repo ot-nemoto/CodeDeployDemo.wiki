@@ -1,3 +1,4 @@
+- [CodeDeployの準備](https://github.com/ot-nemoto/CodeDeployDemo/wiki/Prepare-CodeDeploy)
 - [CodeDeploy用EC2インスタンスの作成](#CodeDeploy用EC2インスタンスの作成)
 - [アプリケーションの作成](#アプリケーションの作成)
 - [デプロイグループの作成](#デプロイグループの作成)
