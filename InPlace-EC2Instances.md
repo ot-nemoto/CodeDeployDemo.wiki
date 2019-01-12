@@ -28,7 +28,7 @@ aws ec2 run-instances \
   --instance-type t2.micro \
   --iam-instance-profile Name=CodeDeployDemo-EC2-Instance-Profile \
   --security-groups CodeDeployDemo-Security-Group \
-  --tag-specifications 'ResourceType=instance,Tags=[{Key=Name,Value=CodeDeployIPEc2Demo}]' 'ResourceType=volume,Tags=[{Key=Name,Value=CodeDeployIPEc2Demo}]'
+  --tag-specifications 'ResourceType=instance,Tags=[{Key=Name,Value=CodeDeployInPlaceInstancesDemo}]' 'ResourceType=volume,Tags=[{Key=Name,Value=CodeDeployInPlaceInstancesDemo}]'
 ```
 
 # CodeDeploy
