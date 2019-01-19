@@ -12,3 +12,5 @@
 - [AWS CodeDeploy 用の Amazon EC2 インスタンスの作成](https://docs.aws.amazon.com/ja_jp/codedeploy/latest/userguide/instances-ec2-create.html)
 - [アプリケーションおよびデプロイグループの作成](https://docs.aws.amazon.com/ja_jp/codedeploy/latest/userguide/tutorials-github-create-application.html)
 - [アプリケーションをインスタンスにデプロイする](https://docs.aws.amazon.com/ja_jp/codedeploy/latest/userguide/tutorials-github-deploy-application.html)
+- [Amazon ECS CLI を使用して EC2 タスクのクラスターを作成する](https://docs.aws.amazon.com/ja_jp/AmazonECS/latest/developerguide/ecs-cli-tutorial-ec2.html)
+- [Amazon ECS CLI を使用して Fargate タスクのクラスターを作成する](https://docs.aws.amazon.com/ja_jp/AmazonECS/latest/developerguide/ecs-cli-tutorial-fargate.html)
