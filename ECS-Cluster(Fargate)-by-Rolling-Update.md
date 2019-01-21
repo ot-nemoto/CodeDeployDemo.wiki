@@ -20,6 +20,8 @@ ecs-cli up \
 cat docker/ecs-fargate-params-template.yml | envsubst > docker/ecs-fargate-params.yml
 ```
 
+[ALBを使う場合はこちら](https://github.com/ot-nemoto/CodeDeployDemo/wiki/ECS-Cluster(Fargate)-by-Rolling-Update-with-ALB)
+
 ```sh
 ecs-cli compose \
   --project-name code-deploy-demo-fargate \
