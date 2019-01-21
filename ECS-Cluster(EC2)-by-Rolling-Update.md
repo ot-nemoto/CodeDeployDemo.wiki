@@ -20,7 +20,7 @@ ecs-cli up \
 
 ### サービスを作成しデプロイ
 
-[ALBを使う場合はこちら](https://github.com/ot-nemoto/CodeDeployDemo/wiki/ECS-Cluster(EC2)-by-Rolling-Update-with-ALB)
+- [ALBを使う場合はこちら](https://github.com/ot-nemoto/CodeDeployDemo/wiki/ECS-Cluster(EC2)-by-Rolling-Update-with-ALB)
 
 ```sh
 ecs-cli compose \
