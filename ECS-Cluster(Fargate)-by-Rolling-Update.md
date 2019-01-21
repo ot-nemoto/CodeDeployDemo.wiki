@@ -20,9 +20,8 @@ ecs-cli up \
 cat docker/ecs-fargate-params-template.yml | envsubst > docker/ecs-fargate-params.yml
 ```
 
-[ALBを使う場合はこちら](https://github.com/ot-nemoto/CodeDeployDemo/wiki/ECS-Cluster(Fargate)-by-Rolling-Update-with-ALB)
-
-[ServiceDiscoveryを使う場合はこちら](https://github.com/ot-nemoto/CodeDeployDemo/wiki/ECS-Cluster(Fargate)-by-Rolling-Update-with-Service-Discovery)
+- [ALBを使う場合はこちら](https://github.com/ot-nemoto/CodeDeployDemo/wiki/ECS-Cluster(Fargate)-by-Rolling-Update-with-ALB)
+- [ServiceDiscoveryを使う場合はこちら](https://github.com/ot-nemoto/CodeDeployDemo/wiki/ECS-Cluster(Fargate)-by-Rolling-Update-with-Service-Discovery)
 
 ```sh
 ecs-cli compose \
