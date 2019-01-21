@@ -20,6 +20,8 @@ ecs-cli up \
 
 ### サービスを作成しデプロイ
 
+[ALBを使う場合はこちら](https://github.com/ot-nemoto/CodeDeployDemo/wiki/Rolling-Update-to-ECS-Cluster(EC2)-with-ALB)
+
 ```sh
 ecs-cli compose \
   --project-name code-deploy-demo-ec2 \
