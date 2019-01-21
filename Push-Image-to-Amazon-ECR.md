@@ -1,10 +1,11 @@
-リポジトリを作成
+# ECR
+### リポジトリを作成
 
 ```sh
 aws ecr create-repository --repository-name code-deploy-demo
 ```
 
-イメージを作成
+### イメージを作成
 ```sh
 git clone https://github.com/ot-nemoto/CodeDeployDemo.git
 cd CodeDeployDemo
@@ -22,7 +23,7 @@ docker build -t ${REPOSITORY_URI}:latest ./docker
 docker tag ${REPOSITORY_URI}:latest ${REPOSITORY_URI}:${IMAGE_TAG}
 ```
 
-リポジトリにイメージをプッシュ
+### イメージをプッシュ
 
 ```sh
 docker push ${REPOSITORY_URI}:latest
