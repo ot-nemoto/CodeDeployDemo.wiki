@@ -32,6 +32,8 @@ docker images
 ### イメージをプッシュ
 
 ```sh
-docker push ${REPOSITORY_URI}:latest
-docker push ${REPOSITORY_URI}:${IMAGE_TAG}
+$(aws ecr get-login --region ${REGION} --no-include-email)
+  # Login Succeeded
+
+docker push ${REPOSITORY_URI}
 ```
