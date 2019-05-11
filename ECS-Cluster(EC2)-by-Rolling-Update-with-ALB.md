@@ -12,6 +12,8 @@ export TARGET_GROUP_ARN=$(aws cloudformation describe-stacks \
   --stack-name code-deploy-demo-alb \
   --query 'Stacks[].Outputs[?OutputKey==`TargetGroupArn`].OutputValue' \
   --output text)
+echo ${TARGET_GROUP_ARN}
+  #
 ```
 
 ### サービスを作成しデプロイ
